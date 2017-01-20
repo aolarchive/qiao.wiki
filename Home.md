@@ -11,6 +11,14 @@ Qiao (橋, the Chinese character for “bridge”,  pronounced as <i>Chiao</i>) 
 ## Architecture
 Qiao consists of one or more data funnels.  Each data funnel transports data to a set of destinations.  Data streams into the funnel via an injector and flows out via one or more emitters.  The following diagram depicts its data flow:<br>
 ### Data Flow Diagram
+
 <TODO>
 ### Terminologies
+
+* **Injector** - injects data from external source into data funnel
+* **Emitter** - ejects data out of data funnel and delivers to the destination
+* **Data Pipe** - an intermediate storage to hold data before ejection
+* **Data Spray** - a mediator that forwards items in data pipe to one or more emitters 
+
+
 
